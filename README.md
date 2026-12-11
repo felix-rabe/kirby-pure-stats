@@ -44,9 +44,9 @@ Pure Stats will then appear as **Stats** in the Kirby Panel Navigation.
 
 ## Requirements
 
-- Kirby 6
+- Kirby 6: v1.1.0 or later
+- Kirby 5: v1.0.3
 - PHP with PDO SQLite support
-- For Kirby 5, use v1.0.2 (requires the Vue runtime compiler to be enabled).
 
 ## Editor’s Note
 
