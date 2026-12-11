@@ -20,6 +20,16 @@ No bot filtering.<br>
 
 ## Installation
 
+### Composer
+
+Run the following command from your Kirby project root:
+
+```bash
+composer require felix-rabe/kirby-pure-stats
+```
+
+### Manual
+
 Download or clone this repository into:
 
 `site/plugins/kirby-pure-stats`
