@@ -34,7 +34,8 @@ Pure Stats will then appear as **Stats** in the Kirby Panel Navigation.
 
 ## Requirements
 
-- Kirby 5
+- Kirby 6: v1.1.0 or later
+- Kirby 5: v1.0.3
 - PHP with PDO SQLite support
 
 ## Editor’s Note

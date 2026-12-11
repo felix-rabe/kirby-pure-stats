@@ -1,0 +1,25 @@
+{
+  "name": "kirby-pure-stats",
+  "version": "1.0.3",
+  "description": "Page-view stats for websites running with Kirby CMS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "kirbyup src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felix-rabe/kirby-pure-stats.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/felix-rabe/kirby-pure-stats/issues"
+  },
+  "homepage": "https://github.com/felix-rabe/kirby-pure-stats#readme",
+  "devDependencies": {
+    "kirbyup": "3.5.1"
+  }
+}
