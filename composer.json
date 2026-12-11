@@ -2,7 +2,7 @@
   "name": "felix-rabe/kirby-pure-stats",
   "description": "Simple, privacy-friendly page-view stats for Kirby CMS.",
   "type": "kirby-plugin",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "license": "MIT",
   "homepage": "https://github.com/felix-rabe/kirby-pure-stats",
   "authors": [
@@ -12,7 +12,7 @@
     }
   ],
   "require": {
-    "getkirby/cms": "^5.0",
+    "getkirby/cms": "^6.0",
     "getkirby/composer-installer": "^1.2"
   },
   "extra": {
